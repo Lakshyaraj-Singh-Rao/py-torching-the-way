@@ -1,0 +1,8 @@
+# Core tensor library
+torch
+
+# Used in the NumPy and PyTorch conversion examples
+numpy
+
+# Opens and runs the learning notebook
+notebook
